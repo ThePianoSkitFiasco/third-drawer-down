@@ -1,0 +1,124 @@
+{
+  "objects": [
+    {
+      "id": "mothers_day_card",
+      "name": "Mother's Day Card",
+      "year": 1998,
+      "condition": "Folded flat at the crease, with a thumbprint of glue shining near the corner.",
+      "found": false,
+      "artifactDetails": [
+        "Pink construction paper with the edges cut unevenly.",
+        "A paper daisy glued to the front, one petal missing.",
+        "Your name written carefully on the back in adult handwriting."
+      ],
+      "memoryFragments": {
+        "neutral": "The card is lighter than it looks. The paper has softened with age and the glitter has mostly let go.",
+        "guilt": "Inside, the message is simple and copied from somewhere. You remember being told to write neatly, not what you wanted to say.",
+        "tender": "There is a small pressed mark where the flower sat while the glue dried. Someone must have laid it flat and waited.",
+        "dissociated": "Pink paper. Silver glitter. A flower shape. The words could belong to any child in any classroom."
+      },
+      "question": "Who kept this because it mattered more to them, or because they could not bear to throw it away?",
+      "drawerPosition": {
+        "x": 105,
+        "y": 170
+      },
+      "placeholderColor": "0x9b7fd4"
+    },
+    {
+      "id": "crayon_drawing",
+      "name": "Crayon Drawing",
+      "year": 1997,
+      "condition": "The page is curled at the lower edge and faintly marked by the wax of other drawings stacked on top.",
+      "found": false,
+      "artifactDetails": [
+        "A house in red crayon with smoke rising straight from the chimney.",
+        "Three figures in the garden, all smiling the same round smile.",
+        "A sun pressed hard into the corner until the paper buckled."
+      ],
+      "memoryFragments": {
+        "neutral": "The colors have held. Red, yellow, green. The paper still smells faintly dusty, like a school folder.",
+        "guilt": "Everyone in the picture is standing close together. You cannot remember if that was true or only easier to draw.",
+        "tender": "The smallest figure has one hand colored over again and again, as if you wanted to make sure it stayed attached.",
+        "dissociated": "A child's house. A child's sun. Simple symbols arranged where they are expected to go."
+      },
+      "question": "Was this the home you had, or the home you knew adults preferred to see?",
+      "drawerPosition": {
+        "x": 210,
+        "y": 205
+      },
+      "placeholderColor": "0xd48f6f"
+    },
+    {
+      "id": "clay_handprint",
+      "name": "Clay Handprint",
+      "year": 1996,
+      "condition": "Chipped at one edge, with fine white dust settling into the lines of the palm.",
+      "found": false,
+      "artifactDetails": [
+        "Painted pale blue, though the color has worn thin over the fingertips.",
+        "A loop of frayed ribbon threaded through a hole at the top.",
+        "Your initials scratched into the back before firing."
+      ],
+      "memoryFragments": {
+        "neutral": "The handprint is smaller than expected. Each finger is shallow and blunt, pressed quickly into cooling clay.",
+        "guilt": "One side is cracked where it must have been dropped or packed carelessly. You cannot tell when that happened.",
+        "tender": "The palm lines are still there, kept by accident and heat. For a moment it feels like touching hands through time.",
+        "dissociated": "A cast of a child's hand. Decorative, durable, impersonal once separated from the hand itself."
+      },
+      "question": "Why does proof that you were once this small feel more like evidence than comfort?",
+      "drawerPosition": {
+        "x": 145,
+        "y": 280
+      },
+      "placeholderColor": "0x7fa6d4"
+    },
+    {
+      "id": "school_report",
+      "name": "School Report",
+      "year": 2001,
+      "condition": "Stored in a clear sleeve gone cloudy with age, the corners squared and protected.",
+      "found": false,
+      "artifactDetails": [
+        "Typed comments from the teacher with blue pen ticks beside each subject.",
+        "A note about being quiet in class but attentive.",
+        "One grade circled lightly in pencil, then rubbed almost away."
+      ],
+      "memoryFragments": {
+        "neutral": "The paper is heavier than the other things in the drawer. It was meant to last, or at least to be filed.",
+        "guilt": "The comments are kind, but they read like measurements taken from across a room. You wonder what was missing between the lines.",
+        "tender": "Someone slid this into plastic to keep it crisp. That small act of order feels almost protective.",
+        "dissociated": "Names, dates, marks, signatures. A record of performance more than a record of a person."
+      },
+      "question": "When praise is written down this neatly, why does it feel so hard to believe it belonged to you?",
+      "drawerPosition": {
+        "x": 290,
+        "y": 180
+      },
+      "placeholderColor": "0xc9c27a"
+    },
+    {
+      "id": "swimming_badge",
+      "name": "Swimming Badge",
+      "year": 1999,
+      "condition": "Still bright at the stitched border, though the center is scuffed where fingers have rubbed it smooth.",
+      "found": false,
+      "artifactDetails": [
+        "An embroidered badge with a dark blue wave and white lettering.",
+        "Loose thread at the back where it was never sewn onto anything.",
+        "A faint smell of chlorine clinging to the fabric."
+      ],
+      "memoryFragments": {
+        "neutral": "The badge is small enough to hide in a palm. Its thread catches the light when the drawer shifts open.",
+        "guilt": "You remember the cold tiles more clearly than the achievement. The applause at the poolside belongs to someone else.",
+        "tender": "It was saved before it could be attached to a towel or costume, kept clean, as if the earning mattered more than the using.",
+        "dissociated": "A stitched token for a completed lesson. Blue thread, white text, a standardized sign of progress."
+      },
+      "question": "Why is the proof of doing well easier to keep than the feeling of having done well?",
+      "drawerPosition": {
+        "x": 260,
+        "y": 295
+      },
+      "placeholderColor": "0x5f8fb8"
+    }
+  ]
+}
